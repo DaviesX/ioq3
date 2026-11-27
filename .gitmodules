@@ -1,0 +1,3 @@
+[submodule "code/tools/sh-renderer"]
+	path = code/tools/sh-renderer
+	url = https://github.com/DaviesX/sh-renderer.git
